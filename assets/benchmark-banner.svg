@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-label="mini-omni benchmark results on golang/go src">
+  <rect width="1200" height="500" fill="#fafaf8"/>
+  <rect x="0.5" y="0.5" width="1199" height="499" fill="none" stroke="#e4e4de"/>
+
+  <g font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="56" y="68" fill="#111110" font-size="34" font-weight="700" letter-spacing="-1">mini-omni</text>
+    <text x="236" y="66" fill="#5c5c56" font-size="16" font-weight="400">Go + SQLite drop-in for Spanner Omni</text>
+    <text x="56" y="96" fill="#6f6f67" font-size="13.5">Real golang/go src/ graph (7,461 files, 113,671 nodes, 433,777 edges, 288 MB DB) · 2 vCPU, 939 MiB RAM VPS</text>
+
+    <line x1="56" y1="120" x2="1144" y2="120" stroke="#e4e4de"/>
+
+    <text x="56" y="168" fill="#111110" font-size="34" font-weight="700" letter-spacing="-0.8">33.3 MiB</text>
+    <text x="56" y="191" fill="#5c5c56" font-size="13">Loaded RSS (16.8 MiB idle)</text>
+
+    <line x1="322" y1="140" x2="322" y2="196" stroke="#e4e4de"/>
+    <text x="352" y="168" fill="#111110" font-size="34" font-weight="700" letter-spacing="-0.8">322.2 QPS</text>
+    <text x="352" y="191" fill="#5c5c56" font-size="13">FTS5 search, c=4 (5.42 ms p50)</text>
+
+    <line x1="618" y1="140" x2="618" y2="196" stroke="#e4e4de"/>
+    <text x="648" y="168" fill="#111110" font-size="34" font-weight="700" letter-spacing="-0.8">137.0 QPS</text>
+    <text x="648" y="191" fill="#5c5c56" font-size="13">FTS5 + trigram, c=4 (16.7 ms p50)</text>
+
+    <line x1="914" y1="140" x2="914" y2="196" stroke="#e4e4de"/>
+    <text x="944" y="168" fill="#111110" font-size="34" font-weight="700" letter-spacing="-0.8">253.8 QPS</text>
+    <text x="944" y="191" fill="#5c5c56" font-size="13">12 devs + 2 CI sync (0 errors)</text>
+
+    <line x1="56" y1="216" x2="1144" y2="216" stroke="#e4e4de"/>
+
+    <text x="56" y="256" fill="#111110" font-size="14" font-weight="600">Search throughput (c=4, QPS)</text>
+    <text x="56" y="275" fill="#7c7c74" font-size="12">Round 3 vs prior rounds</text>
+
+    <line x1="258" y1="296" x2="258" y2="424" stroke="#d4d4cc"/>
+    <line x1="333" y1="296" x2="333" y2="424" stroke="#ededeb"/>
+    <line x1="408" y1="296" x2="408" y2="424" stroke="#ededeb"/>
+    <line x1="483" y1="296" x2="483" y2="424" stroke="#ededeb"/>
+
+    <text x="56" y="315" fill="#4a4a44" font-size="12.5">Baseline LIKE (10k)</text>
+    <rect x="258" y="303" width="31" height="15" rx="2" fill="#b8b8ae"/>
+    <text x="297" y="315" fill="#4a4a44" font-size="12.5">42.0</text>
+
+    <text x="56" y="347" fill="#4a4a44" font-size="12.5">R2 FTS5 + LIKE sub</text>
+    <rect x="258" y="335" width="7" height="15" rx="2" fill="#9c9c92"/>
+    <text x="273" y="347" fill="#4a4a44" font-size="12.5">10.0</text>
+
+    <text x="56" y="379" fill="#111110" font-size="12.5" font-weight="500">R3 FTS5 + trigram</text>
+    <rect x="258" y="367" width="102" height="15" rx="2" fill="#2c6e58"/>
+    <text x="368" y="379" fill="#111110" font-size="12.5" font-weight="600">137.0</text>
+
+    <text x="56" y="411" fill="#111110" font-size="12.5" font-weight="500">R3 FTS5 only</text>
+    <rect x="258" y="399" width="240" height="15" rx="2" fill="#111110"/>
+    <text x="506" y="411" fill="#111110" font-size="12.5" font-weight="600">322.2</text>
+
+    <text x="254" y="440" fill="#8c8c84" font-size="11">0</text>
+    <text x="323" y="440" fill="#8c8c84" font-size="11">100</text>
+    <text x="398" y="440" fill="#8c8c84" font-size="11">200</text>
+    <text x="473" y="440" fill="#8c8c84" font-size="11">300</text>
+
+    <line x1="590" y1="244" x2="590" y2="440" stroke="#e4e4de"/>
+
+    <text x="624" y="256" fill="#111110" font-size="14" font-weight="600">12-engineer mixed workload (30s)</text>
+    <text x="624" y="275" fill="#7c7c74" font-size="12">10,735 ops · 2 CI sync workers · 0 timeouts</text>
+
+    <line x1="786" y1="296" x2="786" y2="424" stroke="#d4d4cc"/>
+    <line x1="876" y1="296" x2="876" y2="424" stroke="#ededeb"/>
+    <line x1="966" y1="296" x2="966" y2="424" stroke="#ededeb"/>
+
+    <text x="624" y="315" fill="#111110" font-size="12.5">FTS5 search (35%)</text>
+    <rect x="786" y="303" width="200" height="15" rx="2" fill="#111110"/>
+    <text x="996" y="315" fill="#111110" font-size="12">88.9 QPS · 19.7 ms</text>
+
+    <text x="624" y="343" fill="#4a4a44" font-size="12.5">Point lookup (25%)</text>
+    <rect x="786" y="331" width="142" height="15" rx="2" fill="#2c6e58"/>
+    <text x="938" y="343" fill="#4a4a44" font-size="12">63.1 QPS · 15.6 ms</text>
+
+    <text x="624" y="371" fill="#4a4a44" font-size="12.5">Neighbor JOIN (20%)</text>
+    <rect x="786" y="359" width="114" height="15" rx="2" fill="#5b6f68"/>
+    <text x="910" y="371" fill="#4a4a44" font-size="12">50.6 QPS · 24.0 ms</text>
+
+    <text x="624" y="399" fill="#4a4a44" font-size="12.5">File list (15%)</text>
+    <rect x="786" y="387" width="86" height="15" rx="2" fill="#8b9792"/>
+    <text x="882" y="399" fill="#4a4a44" font-size="12">38.1 QPS · 16.4 ms</text>
+
+    <text x="624" y="427" fill="#6f6f67" font-size="12.5">UNNEST 50 (5%)</text>
+    <rect x="786" y="415" width="30" height="15" rx="2" fill="#b8b8ae"/>
+    <text x="826" y="427" fill="#6f6f67" font-size="12">13.2 QPS · 57.5 ms</text>
+
+    <line x1="56" y1="458" x2="1144" y2="458" stroke="#e4e4de"/>
+    <text x="56" y="481" fill="#7c7c74" font-size="12">Xeon Platinum 8259CL (2 vCPU) · NVMe · pure Go (CGO_ENABLED=0) · full data in BENCHMARK.md</text>
+    <text x="1144" y="481" fill="#7c7c74" font-size="12" text-anchor="end">Bulk ingest: 3,817 rows/s (554,909 rows, 0 errors)</text>
+  </g>
+</svg>

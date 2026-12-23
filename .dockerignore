@@ -1,0 +1,11 @@
+.git
+.github
+assets
+data
+dist
+*.md
+*.exe
+mini-omni
+mini-omni-*
+release-please-config.json
+.release-please-manifest.json
